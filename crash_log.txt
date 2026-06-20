@@ -1,0 +1,16 @@
+حدث خطأ غير متوقع:
+
+Error creating window handle.
+
+   at System.Windows.Forms.NativeWindow.CreateHandle(CreateParams cp)
+   at System.Windows.Forms.Control.CreateHandle()
+   at System.Windows.Forms.Control.CreateControl(Boolean ignoreVisible)
+   at System.Windows.Forms.Control.CreateControl()
+   at System.Windows.Forms.Control.OnVisibleChanged(EventArgs e)
+   at System.Windows.Forms.Control.OnVisibleChanged(EventArgs e)
+   at System.Windows.Forms.Form.OnVisibleChanged(EventArgs e)
+   at System.Windows.Forms.Control.SetVisibleCore(Boolean value)
+   at System.Windows.Forms.Form.SetVisibleCore(Boolean value)
+   at System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(msoloop reason, ApplicationContext context)
+   at System.Windows.Forms.Application.ThreadContext.RunMessageLoop(msoloop reason, ApplicationContext context)
+   at CardScannerApp.Program.Main() in D:\.net\go out\importance\OCR\files (1)\Program.cs:line 27
